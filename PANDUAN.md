@@ -11,9 +11,11 @@ Buka `index.html` di browser untuk menjalankan website di laptop. Foto dan font 
 
 Foto latar beranda menggunakan `assets/menara-pinisi.jpg`. Foto pimpinan menggunakan `farida-patittingi.png`, `oslan-jumadi.jpeg`, `suarlin.png`, `andi-aslinda.jpg`, `hartati.png`, `arifin-manggau.jpg`, dan `syahruddin.jpg` di folder `assets/`. Saat mengganti foto, perbarui juga nama, jabatan, teks alternatif `alt`, dan tautan sumber. Slogan utama berada pada judul beranda dengan `id="hero-heading"`. Tautan Instagram, Facebook, TikTok, dan YouTube berada pada bagian `contact-socials` di `index.html`. Perbarui alamat `href`, nama akun, dan label aksesibilitas `aria-label` bersama-sama jika akun berubah.
 
-Setiap berita mempunyai `id` unik, kategori, tanggal, judul, ringkasan, foto, paragraf, dan tautan sumber. Gunakan kategori `Literasi` atau `Kegiatan`, atau tambahkan tombol kategori di `index.html`.
+Setiap berita mempunyai `id` unik, kategori, tanggal terbit, judul, ringkasan, foto, dan paragraf isi. Kategori pada daftar berita mengikuti isi `content.js` secara otomatis. Tulisan sendiri dapat mencantumkan `authorName` tanpa tautan ke website lain. Kredit foto dan rujukan digunakan jika memang ada sumbernya.
 
-Gunakan tanggal berformat `YYYY-MM-DD`. Pengumuman dengan `expires` sebelum tanggal hari ini ditampilkan sebagai arsip. Jika `expires` dikosongkan, pengumuman terus aktif. Berita dan pengumuman bertanggal mendatang baru ditampilkan pada tanggal tersebut. Agenda bertanggal mendatang langsung terlihat pada kalender. Perhitungan hari menggunakan WITA.
+Berita dibaca lengkap di `berita.html?id=ID-BERITA`. Tombol Salin tautan dan Bagikan ke WhatsApp tersedia setelah berita dibuka. Panduan beserta contoh penulisan kegiatan yang sudah berlalu terdapat di [PANDUAN_BERITA.md](PANDUAN_BERITA.md).
+
+Gunakan tanggal berformat `YYYY-MM-DD`. Untuk berita, `date` berarti tanggal terbit dan `eventDate` berarti tanggal kegiatan. Entri dengan `draft: true` tidak ditampilkan pada daftar maupun tautan langsung; seluruh isi file tetap publik setelah diunggah, jadi simpan catatan yang belum boleh dipublikasikan di luar website. Pengumuman dengan `expires` sebelum tanggal hari ini ditampilkan sebagai arsip. Jika `expires` dikosongkan, pengumuman terus aktif. Berita dan pengumuman bertanggal mendatang baru ditampilkan pada tanggal tersebut. Agenda bertanggal mendatang langsung terlihat pada kalender. Perhitungan hari menggunakan WITA.
 
 ## Memublikasikan perubahan
 

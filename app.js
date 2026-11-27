@@ -45,12 +45,23 @@ function emptyState(title, description) {
   return box;
 }
 
+function renderNewsFilters() {
+  const categories = ['Semua', ...new Set(window.KKN_NEWS.published(content.news, today).map(item => item.category))];
+  document.querySelector('#news-filters').replaceChildren(...categories.map(category => {
+    const button = element('button', 'filter-button' + (category === newsCategory ? ' active' : ''), category === 'Semua' ? 'Semua berita' : category);
+    button.type = 'button';
+    button.dataset.category = category;
+    button.setAttribute('aria-pressed', String(category === newsCategory));
+    return button;
+  }));
+}
+
 function renderNews() {
   const query = document.querySelector('#news-search').value.trim().toLocaleLowerCase('id');
-  const items = content.news.filter(item => {
+  const items = window.KKN_NEWS.published(content.news, today).filter(item => {
     const matchesCategory = newsCategory === 'Semua' || item.category === newsCategory;
     const searchableText = [item.title, item.summary, item.category].join(' ').toLocaleLowerCase('id');
-    return item.date <= today && matchesCategory && searchableText.includes(query);
+    return matchesCategory && searchableText.includes(query);
   }).sort((first, second) => second.date.localeCompare(first.date));
   const grid = document.querySelector('#news-grid');
   grid.replaceChildren();
@@ -71,13 +82,12 @@ function renderNews() {
 
   items.forEach((item, index) => {
     const card = element('article', 'news-card' + (index === 0 ? ' featured' : ''));
-    const photoButton = element('button', 'news-image-button');
-    photoButton.type = 'button';
-    photoButton.dataset.newsId = item.id;
+    const photoButton = element('a', 'news-image-button');
+    photoButton.href = window.KKN_NEWS.path(item);
     photoButton.setAttribute('aria-label', 'Baca berita ' + item.title);
     const photo = element('img');
-    photo.src = item.image;
-    photo.alt = item.imageAlt;
+    if (item.image) photo.src = item.image;
+    photo.alt = item.imageAlt || item.title;
     photo.loading = 'lazy';
     photo.width = 900;
     photo.height = 600;
@@ -89,19 +99,18 @@ function renderNews() {
     date.dateTime = item.date;
     meta.append(element('span', '', item.category), date);
     const heading = element('h3');
-    const titleButton = element('button', 'news-title-button', item.title);
-    titleButton.type = 'button';
-    titleButton.dataset.newsId = item.id;
+    const titleButton = element('a', 'news-title-button', item.title);
+    titleButton.href = window.KKN_NEWS.path(item);
     heading.append(titleButton);
-    const readButton = element('button', 'text-link', 'Baca berita');
-    readButton.type = 'button';
-    readButton.dataset.newsId = item.id;
+    const readButton = element('a', 'text-link', 'Baca berita');
+    readButton.href = window.KKN_NEWS.path(item);
     readButton.setAttribute('aria-label', 'Baca berita ' + item.title);
     const arrow = element('span', '', '↗');
     arrow.setAttribute('aria-hidden', 'true');
     readButton.append(arrow);
     text.append(meta, heading, element('p', '', item.summary), readButton);
-    card.append(photoButton, text);
+    if (item.image) card.append(photoButton);
+    card.append(text);
     grid.append(card);
   });
 }
@@ -119,26 +128,6 @@ function setNewsCategory(category) {
 function openDialog(dialog) {
   dialog.showModal();
   document.body.classList.add('dialog-open');
-}
-
-function openArticle(id) {
-  const article = content.news.find(item => item.id === id);
-  if (!article) return;
-  const dialog = document.querySelector('#article-dialog');
-  const photo = document.querySelector('#article-image');
-  photo.src = article.image;
-  photo.alt = article.imageAlt;
-  document.querySelector('#article-meta').textContent = article.category + ' · ' + formatDate(article.date);
-  document.querySelector('#article-title').textContent = article.title;
-  const paragraphs = document.querySelector('#article-paragraphs');
-  paragraphs.replaceChildren(...article.paragraphs.map(text => element('p', '', text)));
-  const sources = document.querySelector('#article-sources');
-  sources.replaceChildren(
-    externalLink(article.source, 'Baca sumber berita · ' + article.sourceName + ' ↗'),
-    externalLink(article.photoSource, 'Sumber foto · ' + article.photoSourceName + ' ↗')
-  );
-  openDialog(dialog);
-  dialog.scrollTop = 0;
 }
 
 function renderAnnouncements() {
@@ -352,10 +341,6 @@ document.querySelector('#news-filters').addEventListener('click', event => {
   if (button) setNewsCategory(button.dataset.category);
 });
 document.querySelector('#news-search').addEventListener('input', renderNews);
-document.querySelector('#news-grid').addEventListener('click', event => {
-  const button = event.target.closest('button[data-news-id]');
-  if (button) openArticle(button.dataset.newsId);
-});
 document.querySelector('#announcement-filter').addEventListener('change', renderAnnouncements);
 document.querySelector('#calendar-prev').addEventListener('click', () => changeMonth(-1));
 document.querySelector('#calendar-next').addEventListener('click', () => changeMonth(1));
@@ -423,6 +408,7 @@ navigation.querySelectorAll('a').forEach(link => {
 });
 
 document.querySelector('#copyright-year').textContent = currentYear;
+renderNewsFilters();
 renderNews();
 renderAnnouncements();
 renderCalendar();

@@ -1,10 +1,14 @@
-/* Ubah berita, pengumuman, agenda, dan foto melalui file ini. */
+/* Ubah berita, pengumuman, agenda, dan foto melalui file ini.
+   Berita tulisan sendiri tidak wajib mempunyai source/sourceName.
+   Gunakan date untuk tanggal terbit dan eventDate untuk tanggal kegiatan.
+   Contoh siap salin: PANDUAN_BERITA.md. */
 window.KKN_CONTENT = {
   news: [
     {
       id: 'literasi-2026',
       category: 'Literasi',
       date: '2026-09-04',
+      eventDate: '2026-09-03',
       title: '300 mahasiswa UNM bergerak untuk literasi masyarakat',
       summary: 'Kerja sama UNM dan Perpusnas menghadirkan KKN Tematik Literasi di empat kabupaten.',
       image: 'assets/kkn-literasi-2026.jpeg',
@@ -39,6 +43,7 @@ window.KKN_CONTENT = {
       id: 'pembekalan-genap-2026',
       category: 'Kegiatan',
       date: '2026-02-18',
+      eventDate: '2026-02-18',
       title: 'Pengabdian semester genap dimulai dari pembekalan bersama',
       summary: 'UNM melepas 780 peserta KKN untuk mengabdi di lima kabupaten di Sulawesi Selatan.',
       image: 'assets/kkn-genap-2026.jpeg',

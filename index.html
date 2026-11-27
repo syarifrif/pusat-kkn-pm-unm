@@ -15,6 +15,7 @@
   <link rel="icon" href="assets/unm-crest.png" type="image/png">
   <link rel="stylesheet" href="styles.css">
   <script src="content.js" defer></script>
+  <script src="news-utils.js" defer></script>
   <script src="app.js" defer></script>
 </head>
 <body>
@@ -127,7 +128,7 @@
         <div class="news-toolbar"><div id="news-filters" class="filter-group" role="group" aria-label="Kategori berita"><button class="filter-button active" type="button" data-category="Semua" aria-pressed="true">Semua berita</button><button class="filter-button" type="button" data-category="Literasi" aria-pressed="false">Literasi</button><button class="filter-button" type="button" data-category="Kegiatan" aria-pressed="false">Kegiatan</button></div><label class="search-field"><span class="search-icon" aria-hidden="true"></span><span class="sr-only">Cari berita</span><input id="news-search" type="search" placeholder="Cari berita…" autocomplete="off"></label></div>
         <p id="news-results" class="sr-only" role="status" aria-live="polite"></p>
         <div id="news-grid" class="news-grid"></div>
-        <noscript><p>Aktifkan JavaScript untuk menampilkan berita dan agenda. Berita juga tersedia di <a href="https://unm.ac.id/">laman UNM</a>.</p></noscript>
+        <noscript><p>Aktifkan JavaScript untuk membaca berita dan menampilkan agenda di website ini.</p></noscript>
       </div>
     </section>
 
@@ -167,9 +168,8 @@
     </section>
   </main>
 
-  <footer class="site-footer"><div class="container footer-main"><div class="footer-identity"><a class="brand footer-brand" href="#beranda"><img src="assets/unm-crest.png" alt="Lambang UNM" width="47" height="47"><span><strong>PUSAT KKN-PM</strong><small>UNIVERSITAS NEGERI MAKASSAR</small></span></a></div><nav aria-label="Tautan bagian bawah"><a href="#jenis-kkn">Jenis KKN</a><a href="#profil">Tahapan KKN</a><a href="#berita">Berita</a><a href="#pengumuman">Pengumuman</a><a href="#kontak">Kontak</a></nav><a class="back-top" href="#beranda">Kembali ke atas <span aria-hidden="true">↑</span></a></div><div class="container footer-bottom"><span>© <span id="copyright-year">2026</span> Pusat KKN-PM UNM</span><span>Rancangan awal · Konten bersumber dari laman UNM</span></div></footer>
+  <footer class="site-footer"><div class="container footer-main"><div class="footer-identity"><a class="brand footer-brand" href="#beranda"><img src="assets/unm-crest.png" alt="Lambang UNM" width="47" height="47"><span><strong>PUSAT KKN-PM</strong><small>UNIVERSITAS NEGERI MAKASSAR</small></span></a></div><nav aria-label="Tautan bagian bawah"><a href="#jenis-kkn">Jenis KKN</a><a href="#profil">Tahapan KKN</a><a href="#berita">Berita</a><a href="#pengumuman">Pengumuman</a><a href="#kontak">Kontak</a></nav><a class="back-top" href="#beranda">Kembali ke atas <span aria-hidden="true">↑</span></a></div><div class="container footer-bottom"><span>© <span id="copyright-year">2026</span> Pusat KKN-PM UNM</span><span>Publikasi kegiatan dan pengabdian masyarakat</span></div></footer>
 
-  <dialog id="article-dialog" class="article-dialog" aria-labelledby="article-title"><button class="dialog-close icon-button" type="button" aria-label="Tutup berita">×</button><img id="article-image" class="article-image" src="assets/kkn-literasi-2026.jpeg" alt=""><div class="article-content"><p id="article-meta" class="eyebrow"></p><h2 id="article-title"></h2><div id="article-paragraphs"></div><div id="article-sources" class="article-sources"></div></div></dialog>
   <dialog id="gallery-dialog" class="gallery-dialog" aria-labelledby="gallery-title"><div class="lightbox-top"><span id="gallery-counter"></span><button class="dialog-close icon-button" type="button" aria-label="Tutup foto">×</button></div><div class="lightbox-image-wrap"><button id="gallery-prev" class="icon-button lightbox-arrow" type="button" aria-label="Foto sebelumnya">←</button><img id="gallery-image" src="assets/kkn-literasi-2026.jpeg" alt=""><button id="gallery-next" class="icon-button lightbox-arrow" type="button" aria-label="Foto berikutnya">→</button></div><div class="lightbox-caption"><div><h2 id="gallery-title"></h2><p id="gallery-caption"></p></div><a id="gallery-source" class="text-link" href="https://unm.ac.id/" target="_blank" rel="noopener noreferrer">Sumber foto <span aria-hidden="true">↗</span></a></div></dialog>
 </body>
 </html>
