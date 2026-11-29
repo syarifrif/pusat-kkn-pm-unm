@@ -45,3 +45,8 @@ Profil dan identitas pimpinan dirujuk dari laman resmi UNM dan LP2M. Foto Kepala
 Berita dan foto galeri dirujuk dari publikasi UNM dan Prodi Kewirausahaan. Pengumuman awal merupakan arsip. Agenda awal mencatat 18 Februari dan 3 September 2026. Tambahkan jadwal berikutnya setelah tersedia.
 
 Bagian jenis-jenis KKN berada pada elemen `id="jenis-kkn"` di `index.html`. Ubah judul dan paragraf pada kartu Reguler, Terpadu, Tematik, Kebangsaan, atau Internasional sesuai informasi program yang sudah dikonfirmasi. Tautan bagian ini tersedia pada menu utama dan bagian bawah halaman.
+
+
+## Memastikan pembaruan langsung tampil
+
+File CSS dan JavaScript dimuat dengan penanda versi `?v=20261129-1` pada `index.html` serta `berita.html`. Penanda ini membantu browser mengambil revisi terbaru. Saat menerbitkan pembaruan berikutnya, ubah penanda pada berkas yang diperbarui, misalnya menjadi `?v=20261201-1`, dan unggah kedua file HTML bersama file yang berubah. Khusus perubahan `content.js`, samakan penandanya pada kedua halaman. Jangan mengganti nama file fisiknya menjadi nama yang memakai tanda tanya.
