@@ -1,6 +1,8 @@
 # Menulis berita sendiri di website Pusat KKN-PM UNM
 
-Berita mempunyai halaman baca di dalam website. Pengunjung dapat membaca seluruh tulisan, menyalin tautan berita, dan membagikannya melalui WhatsApp. Pengelolaan tetap melalui file HTML/CSS/JavaScript, tanpa database atau akun admin.
+Berita mempunyai halaman baca di dalam website. Pengunjung dapat membaca seluruh tulisan, menyalin isi beserta kredit, menyalin tautan berita, dan membagikannya melalui WhatsApp. Pengelolaan tetap melalui file HTML/CSS/JavaScript, tanpa database atau akun admin.
+
+Contoh yang sudah dapat dibaca adalah `berita.html?id=pembekalan-genap-2026`. Tulisan tersebut disusun ulang berdasarkan publikasi Humas UNM dengan kredit informasi dan foto tetap dicantumkan. Tanggal terbit versi website ini adalah 29 November 2026, sedangkan tanggal kegiatan ditampilkan terpisah. Untuk berita hasil liputan sendiri, ikuti contoh pengisian berikut dan gunakan data serta dokumentasi milik pengelola.
 
 ## Menambahkan berita
 
@@ -64,9 +66,13 @@ Isi berita menggunakan teks biasa. Tulis paragraf sebagai beberapa string di dal
 ## Membagikan ke pengelola web UNM
 
 1. Buka berita pada website yang sudah diterbitkan.
-2. Tekan **Salin tautan** atau **Bagikan ke WhatsApp**.
-3. Berikan tautan tersebut kepada pengelola web UNM. Mereka dapat menjadikannya rujukan dan mencantumkan sumber Pusat KKN-PM UNM ketika memuat ulang berita.
+2. Tekan **Salin tautan** atau **Bagikan ke WhatsApp**. Gunakan **Salin isi berita** jika membutuhkan naskah beserta tanggal, kredit, dan tautan asalnya. Jika browser tidak mengizinkan penyalinan otomatis, kolom teks muncul agar dapat disalin manual.
+3. Berikan tautan dan naskah tersebut kepada pengelola web UNM. Mereka dapat menjadikannya rujukan dan mencantumkan sumber Pusat KKN-PM UNM ketika memuat ulang berita. Kredit informasi dan foto dari pihak lain yang sudah tercantum tetap disertakan.
 
 Contoh format tautan: `berita.html?id=pembekalan-kkn-contoh`, dengan alamat website di depannya. Tautan mengikuti domain dan subfolder tempat website diterbitkan. Saat dibuka dari file di laptop, tautannya masih berupa file lokal; unggah website sebelum membagikannya kepada orang lain.
 
 Pengambilan otomatis oleh web UNM memerlukan integrasi dan pengaturan pada sisi web UNM. Perubahan pada website Pusat KKN ini menyediakan halaman sumber dan tautan yang dapat dirujuk. Judul dan isi berita dirender oleh JavaScript; tampilan pratinjau media sosial dan pengindeksan tiap berita bergantung pada layanan yang membaca halaman. Bila nantinya dibutuhkan pengambilan otomatis atau metadata berita yang dapat dibaca tanpa JavaScript, mekanismenya perlu disesuaikan bersama pengelola hosting.
+
+## Setelah berita diterbitkan
+
+Uji tautan berita langsung dan muat ulang halaman tersebut. Pertahankan `id` agar tautan lama tetap dapat dipakai. Tambahkan URL berita yang sudah terbit ke `sitemap.xml`; gunakan alamat publik yang aktif. Jangan masukkan draf atau berita bertanggal mendatang ke sitemap.

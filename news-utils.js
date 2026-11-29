@@ -40,5 +40,22 @@ window.KKN_NEWS = (() => {
     } catch { return null; }
   }
 
-  return { today, validDate, published, path, formatDate, webUrl };
+  function articleText(article, url) {
+    return [
+      article.title,
+      article.summary,
+      'Publikasi: Pusat KKN-PM UNM',
+      article.authorName ? 'Penulis: ' + article.authorName : '',
+      'Terbit: ' + formatDate(article.date),
+      validDate(article.eventDate) ? 'Tanggal kegiatan: ' + formatDate(article.eventDate) : '',
+      article.location ? 'Lokasi: ' + article.location : '',
+      ...(article.paragraphs || []),
+      article.image && article.photoSourceName ? 'Foto: ' + article.photoSourceName : '',
+      webUrl(article.source) ? 'Rujukan: ' + (article.sourceName || 'Sumber berita') + '\n' + webUrl(article.source) : '',
+      article.image && webUrl(article.photoSource) ? 'Rujukan foto: ' + webUrl(article.photoSource) : '',
+      webUrl(url) ? 'Tautan berita Pusat KKN-PM UNM: ' + url : ''
+    ].filter(Boolean).join('\n\n');
+  }
+
+  return { today, validDate, published, path, formatDate, webUrl, articleText };
 })();

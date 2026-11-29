@@ -13,13 +13,30 @@ Foto latar beranda menggunakan `assets/menara-pinisi.jpg`. Foto pimpinan menggun
 
 Setiap berita mempunyai `id` unik, kategori, tanggal terbit, judul, ringkasan, foto, dan paragraf isi. Kategori pada daftar berita mengikuti isi `content.js` secara otomatis. Tulisan sendiri dapat mencantumkan `authorName` tanpa tautan ke website lain. Kredit foto dan rujukan digunakan jika memang ada sumbernya.
 
-Berita dibaca lengkap di `berita.html?id=ID-BERITA`. Tombol Salin tautan dan Bagikan ke WhatsApp tersedia setelah berita dibuka. Panduan beserta contoh penulisan kegiatan yang sudah berlalu terdapat di [PANDUAN_BERITA.md](PANDUAN_BERITA.md).
+Berita dibaca lengkap di `berita.html?id=ID-BERITA`. Tersedia tombol Salin isi berita, Salin tautan, dan Bagikan ke WhatsApp. Dua tombol tautan tersedia ketika website dibuka dari hosting. Panduan beserta contoh penulisan kegiatan yang sudah berlalu terdapat di [PANDUAN_BERITA.md](PANDUAN_BERITA.md).
 
 Gunakan tanggal berformat `YYYY-MM-DD`. Untuk berita, `date` berarti tanggal terbit dan `eventDate` berarti tanggal kegiatan. Entri dengan `draft: true` tidak ditampilkan pada daftar maupun tautan langsung; seluruh isi file tetap publik setelah diunggah, jadi simpan catatan yang belum boleh dipublikasikan di luar website. Pengumuman dengan `expires` sebelum tanggal hari ini ditampilkan sebagai arsip. Jika `expires` dikosongkan, pengumuman terus aktif. Berita dan pengumuman bertanggal mendatang baru ditampilkan pada tanggal tersebut. Agenda bertanggal mendatang langsung terlihat pada kalender. Perhitungan hari menggunakan WITA.
 
 ## Memublikasikan perubahan
 
 Simpan perubahan dan muat ulang browser untuk memeriksa hasilnya. Untuk GitHub Pages, unggah atau commit file yang diubah ke branch `main` repositori `syarifrif/pusat-kkn-pm-unm`. Tunggu proses GitHub Pages selesai, lalu muat ulang alamat publik. Jika masih melihat tampilan lama, tekan Ctrl+F5.
+
+Untuk penyerahan seluruh kode dan pemindahan ke server kampus, ikuti [PANDUAN_HOSTING_KAMPUS.md](PANDUAN_HOSTING_KAMPUS.md). Website tetap berupa draf sampai proses peninjauan dan penetapan alamat kampus diselesaikan.
+
+## Menambah dokumentasi sendiri
+
+Simpan foto di `assets/`, kemudian tambahkan objek di dalam `gallery: [` pada `content.js`. Gunakan nama file tanpa spasi dan pertahankan koma antarobjek.
+
+```javascript
+    {
+      image: 'assets/nama-foto-kegiatan.jpg',
+      title: 'Judul dokumentasi',
+      caption: 'Nama kegiatan, tanggal, dan lokasi. Foto: nama fotografer atau dokumentasi Pusat KKN-PM UNM.',
+      alt: 'Deskripsi singkat yang terlihat pada foto'
+    },
+```
+
+Foto milik sendiri tidak memerlukan tautan ke website lain. Tambahkan `source: 'https://alamat-sumber-foto'` hanya jika ada rujukan yang perlu dicantumkan. Tombol Sumber foto otomatis disembunyikan ketika kolom itu kosong; keterangan dan kredit pada `caption` tetap ditampilkan.
 
 ## Sumber konten
 

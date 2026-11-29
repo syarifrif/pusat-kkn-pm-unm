@@ -2,6 +2,8 @@
 
 Pemeriksaan identitas dan jabatan dilakukan pada 11 November 2026.
 
+Pada 29 November 2026, identitas pimpinan dicocokkan kembali dengan hasil penelusuran laman resmi UNM dan struktur LP2M. Susunan pimpinan yang ditampilkan dipertahankan.
+
 ## Identitas pimpinan
 
 - Rektor dan Wakil Rektor https://unm.ac.id/pimpinan-unm/
@@ -42,3 +44,11 @@ Lima nama jenis KKN diberikan oleh pengelola pada 11 November 2026. Deskripsi be
 - Tematik Literasi https://lp2m.unm.ac.id/2026/09/15/perpusnas-dan-kemendiktisaintek-lepas-300-mahasiswa-unm-untuk-kkn-tematik-literasi/
 - Kebangsaan https://unm.ac.id/2024/07/26/dampingi-mahasiswa-unm-prof-aslinda-hadiri-pembukaan-kkn-kebangsaan-dan-pencanganan-zona-integritas-di-ambon/
 - Internasional dan Kebangsaan https://lp2m.unm.ac.id/pusat-kkn-pemberdayaan-masyarakat/
+
+## Contoh berita pembekalan
+
+Naskah pembekalan pada `content.js` disusun ulang pada 29 November 2026 berdasarkan publikasi Humas UNM berikut, dengan kredit foto tetap dicantumkan:
+
+https://unm.ac.id/2026/02/18/plt-rektor-resmi-lepas-780-mahasiswa-ikuti-program-kkn/
+
+Naskah tidak menggunakan kutipan langsung atau menyatakan bahwa pengelola melakukan liputan di lokasi. Penambahan berita hasil liputan sendiri berikutnya mengikuti `PANDUAN_BERITA.md`.

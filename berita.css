@@ -22,10 +22,13 @@
 .news-share { border-left: 1px solid var(--line); padding-left: 28px; }
 .news-share h2 { font-family: var(--body); font-size: 12px; letter-spacing: 0; margin-bottom: 17px; }
 .news-share .button { min-height: 44px; font-size: 11px; padding: 12px 17px; gap: 20px; }
+.news-share .button-copy { display: flex; margin-top: 10px; border: 1px solid var(--line); background: transparent; color: var(--ink); }
+.news-share .button-copy:hover { background: #f1eedf; }
 .news-share .text-link { font-size: 11px; margin-top: 18px; gap: 10px; }
 .news-share p { font-size: 11px; color: var(--muted); line-height: 1.7; margin-top: 14px; }
 .news-share label { font-size: 11px; line-height: 1.7; }
-.news-share input { display: block; width: 100%; min-width: 0; padding: 9px; margin-top: 8px; border: 1px solid var(--line); border-radius: 3px; }
+.news-share input, .news-share textarea { display: block; width: 100%; min-width: 0; padding: 9px; margin-top: 8px; border: 1px solid var(--line); border-radius: 3px; font: inherit; }
+.news-share textarea { resize: vertical; }
 .related-news { border-top: 1px solid var(--line); padding-top: 35px; margin-top: 65px; }
 .related-news h2 { font-size: 29px; margin-top: 10px; }
 #related-news-list { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; margin-top: 26px; }

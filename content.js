@@ -42,20 +42,24 @@ window.KKN_CONTENT = {
     {
       id: 'pembekalan-genap-2026',
       category: 'Kegiatan',
-      date: '2026-02-18',
+      date: '2026-11-29',
       eventDate: '2026-02-18',
-      title: 'Pengabdian semester genap dimulai dari pembekalan bersama',
-      summary: 'UNM melepas 780 peserta KKN untuk mengabdi di lima kabupaten di Sulawesi Selatan.',
+      location: 'Ballroom Teater Menara Pinisi UNM, Makassar',
+      title: 'Pembekalan KKN UNM, 780 Mahasiswa Siap Mengabdi di Lima Kabupaten',
+      summary: 'Catatan pembekalan dan pelepasan KKN semester genap 2025/2026 di Menara Pinisi.',
       image: 'assets/kkn-genap-2026.jpeg',
       imageAlt: 'Acara pembekalan dan pelepasan KKN UNM semester genap pada Februari 2026',
+      imageCaption: 'Pembekalan dan pelepasan KKN, 18 Februari 2026.',
       paragraphs: [
-        'Pembekalan umum dan pelepasan 780 mahasiswa KKN berlangsung di Ballroom Teater Menara Pinisi pada 18 Februari 2026. Pesertanya terdiri atas KKN PPL Terpadu angkatan XXXII dan KKN Reguler angkatan LIV semester genap 2025/2026.',
-        'Mahasiswa ditempatkan di Barru, Pinrang, Wajo, Bone, dan Gowa. Dalam kegiatan tersebut, peserta diarahkan untuk menjaga nama baik almamater serta menyusun pengabdian yang relevan dengan kebutuhan masyarakat.'
+        'Makassar — Sebanyak 780 mahasiswa mengikuti pembekalan umum dan pelepasan KKN UNM di Ballroom Teater Menara Pinisi pada 18 Februari 2026. Kegiatan ini mengawali pengabdian mahasiswa semester genap 2025/2026.',
+        'Berdasarkan publikasi Humas UNM, peserta berasal dari KKN PPL Terpadu angkatan XXXII dan KKN Reguler angkatan LIV. Penempatan mencakup Kabupaten Barru, Pinrang, Wajo, Bone, dan Gowa.',
+        'Plt. Rektor UNM, Prof. Dr. Farida Patittingi, mengarahkan peserta untuk menjaga nama baik almamater serta belajar langsung dari kondisi masyarakat. Mahasiswa juga didorong membawa empati dan kepekaan sosial selama menjalankan pengabdian.',
+        'Program yang disusun diharapkan memberi manfaat berkelanjutan dengan menerapkan pengetahuan mahasiswa pada kebutuhan masyarakat. Pelepasan ditandai pemasangan jaket almamater kepada perwakilan peserta.'
       ],
       sourceName: 'Humas Universitas Negeri Makassar',
-      source: 'https://unm.ac.id/plt-rektor-resmi-lepas-780-mahasiswa-ikuti-program-kkn/',
+      source: 'https://unm.ac.id/2026/02/18/plt-rektor-resmi-lepas-780-mahasiswa-ikuti-program-kkn/',
       photoSourceName: 'Humas UNM',
-      photoSource: 'https://unm.ac.id/plt-rektor-resmi-lepas-780-mahasiswa-ikuti-program-kkn/'
+      photoSource: 'https://unm.ac.id/2026/02/18/plt-rektor-resmi-lepas-780-mahasiswa-ikuti-program-kkn/'
     }
   ],
   announcements: [

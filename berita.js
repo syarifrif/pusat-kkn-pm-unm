@@ -85,27 +85,43 @@
   // Alamat mengikuti lokasi website, termasuk subfolder GitHub Pages.
   const url = new URL(news.path(article), window.location.href).href;
   document.querySelector('#news-link').value = url;
+  const plainText = news.articleText(article, url);
+  document.querySelector('#news-copy-text').value = plainText;
   const share = document.querySelector('#share-whatsapp');
   if (['http:', 'https:'].includes(window.location.protocol)) {
     share.href = 'https://wa.me/?text=' + encodeURIComponent(article.title + '\n' + url);
+    const canonical = node('link');
+    canonical.rel = 'canonical';
+    canonical.href = url;
+    document.head.append(canonical);
   } else {
     share.hidden = true;
+    document.querySelector('#copy-news-link').hidden = true;
     document.querySelector('#share-status').textContent = 'Tautan dapat dibagikan setelah website diunggah ke hosting.';
   }
 
-  document.querySelector('#copy-news-link').addEventListener('click', async () => {
+  async function copyContent(value, manualId, fieldId, message) {
     const status = document.querySelector('#share-status');
+    document.querySelector('#manual-copy').hidden = true;
+    document.querySelector('#manual-text').hidden = true;
     try {
       if (!navigator.clipboard || !window.isSecureContext) throw new Error('Salin manual');
-      await navigator.clipboard.writeText(url);
-      status.textContent = 'Tautan berita berhasil disalin.';
+      await navigator.clipboard.writeText(value);
+      status.textContent = message;
     } catch {
-      document.querySelector('#manual-copy').hidden = false;
-      const input = document.querySelector('#news-link');
+      document.querySelector(manualId).hidden = false;
+      const input = document.querySelector(fieldId);
       input.focus();
       input.select();
-      status.textContent = 'Salin alamat yang dipilih menggunakan menu Salin atau Ctrl+C.';
+      status.textContent = 'Salin teks yang dipilih menggunakan menu Salin atau Ctrl+C.';
     }
+  }
+
+  document.querySelector('#copy-news-link').addEventListener('click', () => {
+    copyContent(url, '#manual-copy', '#news-link', 'Tautan berita berhasil disalin.');
+  });
+  document.querySelector('#copy-news-text').addEventListener('click', () => {
+    copyContent(plainText, '#manual-text', '#news-copy-text', 'Isi berita dan kredit sumber berhasil disalin.');
   });
 
   const others = items.filter(item => item.id !== article.id).slice(0, 3);

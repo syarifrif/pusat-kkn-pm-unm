@@ -293,7 +293,11 @@ function updateGallery() {
   image.alt = item.alt;
   document.querySelector('#gallery-title').textContent = item.title;
   document.querySelector('#gallery-caption').textContent = item.caption;
-  document.querySelector('#gallery-source').href = item.source;
+  const source = document.querySelector('#gallery-source');
+  const sourceUrl = window.KKN_NEWS.webUrl(item.source);
+  source.hidden = !sourceUrl;
+  if (sourceUrl) source.href = sourceUrl;
+  else source.removeAttribute('href');
   document.querySelector('#gallery-prev').hidden = content.gallery.length < 2;
   document.querySelector('#gallery-next').hidden = content.gallery.length < 2;
 }
