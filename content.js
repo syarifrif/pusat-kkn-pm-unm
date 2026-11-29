@@ -100,6 +100,18 @@ window.KKN_CONTENT = {
   ],
   gallery: [
     {
+      image: 'assets/dokumentasi-kkn-kebersamaan.jpeg',
+      title: 'Kebersamaan dalam kegiatan KKN',
+      caption: 'Suasana kegiatan KKN UNM. Dokumentasi yang diberikan pengelola website.',
+      alt: 'Perwakilan kegiatan KKN UNM berdiri di depan layar berlatar Menara Pinisi'
+    },
+    {
+      image: 'assets/dokumentasi-kkn-foto-bersama.jpeg',
+      title: 'Foto bersama peserta KKN',
+      caption: 'Foto bersama dalam kegiatan KKN UNM. Dokumentasi yang diberikan pengelola website.',
+      alt: 'Peserta berjas almamater kuning berfoto bersama di auditorium'
+    },
+    {
       image: 'assets/kkn-literasi-2026.jpeg',
       title: 'Langkah awal pengabdian',
       caption: 'Pelepasan KKN UNM, 3 September 2026. Foto Humas UNM.',
