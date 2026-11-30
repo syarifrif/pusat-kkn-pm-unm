@@ -130,7 +130,7 @@ window.KKN_CONTENT = {
     },
     {
       image: 'assets/kkn-pelepasan-2026.jpeg',
-      title: 'Bersama. menuju lokasi KKN',
+      title: 'Bersama.. menuju lokasi KKN',
       caption: 'Dokumentasi pelepasan, 3 September 2026. Foto Humas UNM.',
       alt: 'Dokumentasi pelepasan peserta KKN UNM di Menara Pinisi',
       source: 'https://unm.ac.id/kerjasama-bersama-perpusnas-ri-unm-resmi-lepas-300-mahasiswa-kkn-literasi/'
