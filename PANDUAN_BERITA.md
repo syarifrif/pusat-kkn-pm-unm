@@ -4,7 +4,40 @@ Berita mempunyai halaman baca di dalam website. Pengunjung dapat membaca seluruh
 
 Contoh yang sudah dapat dibaca adalah `berita.html?id=pembekalan-genap-2026`. Tulisan tersebut disusun ulang berdasarkan publikasi Humas UNM dengan kredit informasi dan foto tetap dicantumkan. Tanggal terbit versi website ini adalah 29 November 2026, sedangkan tanggal kegiatan ditampilkan terpisah. Untuk berita hasil liputan sendiri, ikuti contoh pengisian berikut dan gunakan data serta dokumentasi milik pengelola.
 
-## Menambahkan berita
+## Model artikel mandiri dengan halaman sendiri
+
+Contoh baru: `berita/pembekalan-mahasiswa-kkn-unm.html`, berjudul **Pembekalan KKN UNM: Menyiapkan Mahasiswa untuk Pengabdian yang Berdampak**. Naskah ini ditulis untuk website Pusat KKN-PM UNM sebagai artikel pembekalan umum. Foto diberi keterangan sebagai arsip. Rincian acara khusus ditambahkan setelah bahan liputan tersedia.
+
+Beranda menampilkan gambar, judul, tanggal terbit, dan cuplikan. Klik judul, gambar, atau **Baca selengkapnya** untuk membuka artikel lengkap di website sendiri. Artikel mandiri ini sudah memuat isi pada HTML, sehingga tetap dapat dibaca ketika JavaScript tidak aktif.
+
+Untuk menambah artikel dengan model yang sama:
+
+1. Salin file `berita/pembekalan-mahasiswa-kkn-unm.html`, lalu ganti namanya memakai huruf kecil dan tanda hubung, misalnya `berita/kegiatan-kkn-di-desa.html`.
+2. Ganti judul pada `<title>`, `og:title`, dan `<h1 id="news-title">`. Ganti cuplikan pada meta description, `og:description`, dan `id="news-summary"`.
+3. Ganti tanggal terbit pada `<time datetime="YYYY-MM-DD">` beserta teks tanggalnya. Jika ingin mencantumkan penulis, tambahkan `<p>Penulis: <span id="news-author">Nama penulis</span></p>` dalam `id="news-byline"`.
+4. Ganti isi dalam `id="news-paragraphs"`. Gunakan `<p>Isi paragraf.</p>` dan `<h2>Subjudul</h2>`. Untuk liputan acara, tulis tanggal kegiatan yang sebenarnya di dalam naskah dan isi dengan informasi yang sudah diperiksa.
+5. Ganti foto, alt, keterangan, dan `id="news-photo-credit"`. Jalur foto pada artikel di folder `berita/` dimulai dengan `../assets/`.
+6. Ganti `canonical` dan `og:url` sesuai alamat artikel baru, serta `og:image` sesuai alamat publik fotonya.
+7. Tambahkan ringkasan pada `news: [` di `content.js`, seperti contoh berikut. `page` menunjuk file artikel; `image` pada kartu beranda dimulai dari `assets/`.
+
+```javascript
+    {
+      id: 'kegiatan-kkn-di-desa',
+      page: 'berita/kegiatan-kkn-di-desa.html',
+      category: 'Kegiatan',
+      date: 'YYYY-MM-DD',
+      title: 'Judul berita kegiatan',
+      summary: 'Ringkasan singkat untuk beranda.',
+      image: 'assets/nama-foto.jpg',
+      imageAlt: 'Deskripsi foto kegiatan'
+    },
+```
+
+8. Tambahkan URL artikel ke `sitemap.xml`, lalu unggah HTML artikel, foto, `content.js`, serta pembaruan penanda versi pada kedua halaman utama sesuai `PANDUAN.md`.
+
+Isi artikel mandiri diedit pada file HTML-nya; `content.js` menyimpan ringkasannya untuk beranda. Siapkan file HTML yang belum boleh dipublikasikan di luar folder hosting sampai siap diunggah, karena file HTML yang sudah diunggah dapat dibuka langsung.
+
+## Menambahkan berita melalui content.js
 
 1. Buka `content.js`. Cari `news: [`.
 2. Salin contoh objek di bawah tepat setelah tanda `[` tersebut, sebelum berita yang sudah ada. Pertahankan koma setelah `},` untuk memisahkan berita.

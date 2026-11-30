@@ -23,6 +23,7 @@ window.KKN_NEWS = (() => {
   }
 
   function path(item) {
+    if (typeof item.page === 'string' && /^berita\/[a-z0-9-]+\.html$/.test(item.page)) return item.page;
     return 'berita.html?id=' + encodeURIComponent(item.id);
   }
 

@@ -5,6 +5,16 @@
 window.KKN_CONTENT = {
   news: [
     {
+      id: 'pembekalan-mahasiswa-kkn-unm',
+      page: 'berita/pembekalan-mahasiswa-kkn-unm.html',
+      category: 'Artikel',
+      date: '2026-11-30',
+      title: 'Pembekalan KKN UNM: Menyiapkan Mahasiswa untuk Pengabdian yang Berdampak',
+      summary: 'Pembekalan menjadi ruang persiapan mahasiswa untuk memahami peran, menyusun langkah, dan membangun kerja sama sebelum mengabdi bersama masyarakat.',
+      image: 'assets/dokumentasi-kkn-foto-bersama.jpeg',
+      imageAlt: 'Arsip foto bersama peserta KKN UNM berjas almamater kuning di auditorium'
+    },
+    {
       id: 'literasi-2026',
       category: 'Literasi',
       date: '2026-09-04',

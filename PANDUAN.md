@@ -5,13 +5,13 @@ Buka `index.html` di browser untuk menjalankan website di laptop. Foto dan font 
 ## Mengganti isi
 
 - Ubah judul, jenis-jenis KKN, tahapan KKN, foto/nama/jabatan pimpinan, slogan, dan kontak di `index.html`.
-- Ubah berita, pengumuman, agenda, dan keterangan foto galeri di `content.js`.
+- Ubah ringkasan berita, pengumuman, agenda, dan keterangan foto galeri di `content.js`. Isi artikel mandiri diedit pada file HTML di folder `berita/`; isi berita dengan alamat `berita.html?id=...` tetap berada di `content.js`.
 - Simpan foto di `assets/`, lalu tulis lokasi file yang sesuai pada `src` gambar di HTML atau kolom `image` di `content.js`.
 - Ubah warna dan tampilan di `styles.css`.
 
 Foto latar beranda menggunakan `assets/menara-pinisi.jpg`. Foto pimpinan menggunakan `farida-patittingi.png`, `oslan-jumadi.jpeg`, `suarlin.png`, `andi-aslinda.jpg`, `hartati.png`, `arifin-manggau.jpg`, dan `syahruddin.jpg` di folder `assets/`. Saat mengganti foto, perbarui juga nama, jabatan, teks alternatif `alt`, dan tautan sumber. Slogan utama berada pada judul beranda dengan `id="hero-heading"`. Tautan Instagram, Facebook, TikTok, dan YouTube berada pada bagian `contact-socials` di `index.html`. Perbarui alamat `href`, nama akun, dan label aksesibilitas `aria-label` bersama-sama jika akun berubah.
 
-Setiap berita mempunyai `id` unik, kategori, tanggal terbit, judul, ringkasan, foto, dan paragraf isi. Kategori pada daftar berita mengikuti isi `content.js` secara otomatis. Tulisan sendiri dapat mencantumkan `authorName` tanpa tautan ke website lain. Kredit foto dan rujukan digunakan jika memang ada sumbernya.
+Setiap berita mempunyai `id` unik, kategori, tanggal terbit, judul, ringkasan, dan foto. Kolom `page` mengarahkan kartu berita ke artikel HTML mandiri, misalnya `berita/pembekalan-mahasiswa-kkn-unm.html`. Jika `page` tidak diisi, isi menggunakan `paragraphs` dan dibaca melalui `berita.html?id=...`. Kategori pada daftar berita mengikuti isi `content.js` secara otomatis. Tulisan sendiri dapat mencantumkan `authorName` tanpa tautan ke website lain. Kredit foto dan rujukan digunakan jika memang ada sumbernya.
 
 Berita dibaca lengkap di `berita.html?id=ID-BERITA`. Tersedia tombol Salin isi berita, Salin tautan, dan Bagikan ke WhatsApp. Dua tombol tautan tersedia ketika website dibuka dari hosting. Panduan beserta contoh penulisan kegiatan yang sudah berlalu terdapat di [PANDUAN_BERITA.md](PANDUAN_BERITA.md).
 

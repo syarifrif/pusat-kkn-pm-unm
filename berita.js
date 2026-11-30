@@ -7,6 +7,11 @@
   const article = items.find(item => item.id === id);
   document.querySelector('#copyright-year').textContent = new Date().getFullYear();
 
+  if (article && news.path(article).startsWith('berita/')) {
+    window.location.replace(new URL(news.path(article), window.location.href).href);
+    return;
+  }
+
   function node(tag, className, text) {
     const result = document.createElement(tag);
     if (className) result.className = className;

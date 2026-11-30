@@ -64,6 +64,7 @@ function renderNews() {
     return matchesCategory && searchableText.includes(query);
   }).sort((first, second) => second.date.localeCompare(first.date));
   const grid = document.querySelector('#news-grid');
+  grid.classList.toggle('has-more-news', items.length > 3);
   grid.replaceChildren();
   document.querySelector('#news-results').textContent = items.length + ' berita ditemukan.';
 
@@ -102,7 +103,7 @@ function renderNews() {
     const titleButton = element('a', 'news-title-button', item.title);
     titleButton.href = window.KKN_NEWS.path(item);
     heading.append(titleButton);
-    const readButton = element('a', 'text-link', 'Baca berita');
+    const readButton = element('a', 'text-link', 'Baca selengkapnya');
     readButton.href = window.KKN_NEWS.path(item);
     readButton.setAttribute('aria-label', 'Baca berita ' + item.title);
     const arrow = element('span', '', '↗');

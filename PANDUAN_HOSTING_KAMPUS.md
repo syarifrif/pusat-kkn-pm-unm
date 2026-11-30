@@ -22,7 +22,7 @@ Tidak diperlukan aturan pengalihan semua URL ke `index.html`. Halaman berita dil
 
 Sesudah alamat kampus diputuskan dan website dapat dibuka:
 
-1. Pada `index.html`, ganti alamat di `link rel="canonical"`, `meta property="og:url"`, dan `meta property="og:image"` dari GitHub Pages menjadi alamat kampus yang sebenarnya. URL gambar menunjuk ke `assets/menara-pinisi.jpg` pada alamat baru.
+1. Pada `index.html` dan setiap artikel di folder `berita/`, ganti alamat di `link rel="canonical"`, `meta property="og:url"`, dan `meta property="og:image"` dari GitHub Pages menjadi alamat kampus yang sebenarnya. URL gambar menunjuk ke foto yang dipakai halaman tersebut pada alamat baru.
 2. Pada `sitemap.xml`, ganti awalan `https://syarifrif.github.io/pusat-kkn-pm-unm/` pada setiap `loc` dengan alamat baru. Pertahankan jalur `berita.html?id=...` beserta ID berita. Jika ada lebih dari satu parameter, tulis tanda `&` sebagai `&amp;` di XML.
 3. Periksa tautan beranda dan berita. Tautan baca, kembali, serta tombol berbagi mengikuti lokasi hosting secara otomatis; folder website tetap dapat dipindahkan tanpa mengganti tautan aset satu per satu.
 4. Tambahkan dan verifikasi properti alamat baru pada Google Search Console menggunakan metode yang dapat dikelola pemilik hosting. Kirim `sitemap.xml` setelah alamat baru aktif. Jika ada file verifikasi atau tag verifikasi yang sudah dipasang untuk alamat lama, pertahankan sesuai kebutuhan properti tersebut; properti alamat baru perlu pengaturan tersendiri.

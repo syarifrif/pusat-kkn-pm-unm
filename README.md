@@ -32,6 +32,8 @@ Draf online: https://syarifrif.github.io/pusat-kkn-pm-unm/
 - `content.js`: berita, pengumuman, agenda, dan galeri.
 - `app.js` dan `styles.css`: interaksi dan tampilan halaman utama.
 - `berita.html`, `berita.js`, `berita.css`: halaman baca berita.
+- `berita/`: artikel mandiri dengan isi HTML lengkap; contoh awal adalah artikel pembekalan mahasiswa KKN UNM.
+- `article.js`: penyalinan dan berbagi artikel HTML mandiri.
 - `news-utils.js`: pengolahan tanggal, tautan, dan teks berita.
 - `assets/`: foto, logo, serta font lokal.
 - `sitemap.xml`: daftar URL untuk alamat publik yang sedang digunakan.
