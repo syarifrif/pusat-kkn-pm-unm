@@ -137,7 +137,9 @@ window.KKN_CONTENT = {
     },
     {
       image: 'assets/kkn-pembekalan-2026.jpeg',
-      title: 'Pembekalan sebelum berangkat',
+      title: 'Pembekalan sebelum berangkat
+         Prof. Dr. Khairul Munadi, S.T., M.Eng. 
+',
       caption: 'Rangkaian kegiatan pada 3 September 2026. Foto Humas UNM.',
       alt: 'Rangkaian kegiatan pembekalan dan pelepasan KKN UNM September 2026',
       source: 'https://unm.ac.id/kerjasama-bersama-perpusnas-ri-unm-resmi-lepas-300-mahasiswa-kkn-literasi/'
